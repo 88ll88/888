@@ -1,0 +1,14 @@
+{
+  "name": "88ll88",
+  "short_name": "88ll88",
+  "start_url": "/888/app.html",
+  "scope": "/888/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/888/b1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
